@@ -15,3 +15,4 @@ Welcome to the withumb wiki!
 
 * Funnyvale [repo](https://github.com/koodaamo/funnyvale/tree/master/WiThumb) (forked)
 * Some [blog posts](https://koodaamo.wordpress.com/tag/withumb/)
+* [Build a thermometer](https://www.instructables.com/id/How-to-Build-a-WiFi-Thermometer/)
